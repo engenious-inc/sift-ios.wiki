@@ -70,7 +70,7 @@ ssh username@ip-address
 7. For running nodes you need to create a config.json file.
 
 Example:
-"{
+{
  "xctestrunPath": "path to .xctestrun, this file generate by Xcode when make a build for test",
     "outputDirectoryPath": "path where tests results will be collected",
     "rerunFailedTest": 1, // attempts for retry
@@ -96,8 +96,7 @@ Example:
           }
         }
     ]
-}"
-
+}
 - xctestrunPath - to get this file you have to build the project for tests.
 And then go to DerivedData folder and find the path to the file .xctestrun
 - outputDirectoryPath - in your SIFT folder create Results folder and give the path to this key
