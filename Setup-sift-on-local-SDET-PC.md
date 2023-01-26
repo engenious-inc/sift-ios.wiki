@@ -70,33 +70,33 @@ ssh username@ip-address
 7. For running nodes you need to create a config.json file.
 
 Example:
-{
- "xctestrunPath": "path to .xctestrun, this file generate by Xcode when make a build for test",
-    "outputDirectoryPath": "path where tests results will be collected",
-    "rerunFailedTest": 1, // attempts for retry
-    "testsBucket": 1,
-    "testsExecutionTimeout": 120, // timeout
-    "nodes": // array of nodes (mac)
-    [
-        {
-          "name": "Node1",
-          "host": "127.0.0.1",
-          "port": 22,
-          "deploymentPath": "path where all necessary stuff will be stored on the node",
-         "UDID": {
-                        "devices": ["devices udid, can be null"],
-                        "simulators": ["simulators udid, can be null"]
-                    },
-          "xcodePath": "/Applications/Xcode.app",
-          "authorization": {
-            "data": {
-              "username": "username",
-              "password": "password"
-            }
-          }
-        }
-    ]
-}
+`{`
+ `"xctestrunPath": "path to .xctestrun, this file generate by Xcode when make a build for test",`
+    `"outputDirectoryPath": "path where tests results will be collected",`
+    `"rerunFailedTest": 1, // attempts for retry`
+    `"testsBucket": 1,`
+    `"testsExecutionTimeout": 120, // timeout`
+    `"nodes": // array of nodes (mac)`
+    `[`
+        `{`
+          `"name": "Node1",`
+          `"host": "127.0.0.1",`
+          `"port": 22,`
+          `"deploymentPath": "path where all necessary stuff will be stored on the node",`
+         `"UDID": {`
+                        `"devices": ["devices udid, can be null"],`
+                        `"simulators": ["simulators udid, can be null"]`
+                    `},`
+          `"xcodePath": "/Applications/Xcode.app",`
+          `"authorization": {`
+            `"data": {`
+              `"username": "username",`
+              `"password": "password"`
+            `}`
+          `}`
+        `}`
+    `]`
+`}`
 
 - xctestrunPath - to get this file you have to build the project for tests.
 And then go to DerivedData folder and find the path to the file .xctestrun
