@@ -21,28 +21,29 @@ Install SDK
 https://developer.apple.com/documentation/xcode 
 
 Special case:
+
 For running Sift you have to install Homebrew.
 First check if you have it on your Mac. Open terminal and write the command:
-brew -v
+
+`brew -v`
+
 If the terminal shows you the Homebrew version you can continue with the next step. If not, just follow the instructions from official Homebrew documentation.
 https://docs.brew.sh/Installation
 
 ## #3.2. Setup applications builds
 
 Application which is tested and autotests 
-1. Open your application from Xcode and create a Test Plan. Then make build for testing: Product -> Build For -> Testing (Image 1)
+
+1. Open your application from Xcode and create a Test Plan. Then make build for testing: Product -> Build For -> Testing 
+
 2. Go to DerivedData folder and find the path to the file .xctestrun. This path will be used in the config.json file in next steps as a value for key "xctestrunPath".
 
 Build from terminal
-You can use the terminal to build for testing. In this case you can specify a path to DerivedData. In this case it will be easier to find the xctestrun file. And then you can get the path to the xctestrun file from this directory and in next steps as a value for key "xctestrunPath".
+
+You can use the terminal to build for testing. In this case you can specify a path to DerivedData. It will be easier to find the xctestrun file. And then you can get the path to the xctestrun file from this directory and in next steps as a value for key "xctestrunPath".
 Example:
-xcodebuild 
--workspace MyApp.xcworkspace \ 
--scheme MyAppScheme \ 
--sdk iphonesimulator \ 
--destination 'platform=iOS Simulator,name=iPhone 12,OS=16.2' \ 
--derivedDataPath pathToFolderForXctestrunFIle \
-build-for-testing
+
+`xcodebuild -workspace MyApp.xcworkspace -scheme MyAppScheme -sdk iphonesimulator -destination 'platform=iOS Simulator,name=iPhone 12,OS=16.2' -derivedDataPath pathToFolderForXctestrunFIle build-for-testing`
 
 ## #3.3. Setup sift node(s)
 
@@ -50,33 +51,46 @@ Sift node(s), how to build and setup
 1. Go to https://github.com/engeniousio/sift-ios (production branch)
 2. Create a new empty folder on your computer and clone SIFT repo. 
 3. Open terminal, go to the folder with SIFT, and write this command 
-sh make.sh  
+
+`sh make.sh ` 
+
 4. When the script is successfully completed, write the next command 
-swift build -c release 
+
+`swift build -c release `
+
 And wait till the build will be completed. 
 5. Enable remote login:
 System Preferences -> Sharing -> Remote Login
 6. Set up SSH key:
 - The first step is to create the key pair on the client machine:
-ssh-keygen -t rsa
+
+`ssh-keygen -t rsa`
+
 - Once you have entered the Gen Key command, you will get a few more questions about file in which to save the key and a passphrase but use default id_rsa name for key and empty passphrase.
 - Once the key pair is generated, it’s time to place the public key on the server that we want to use. You can copy the public key into the new machine’s authorized_keys file with the command:
-cp ~/.ssh/id_rsa.pub ~/.ssh/authorized_keys
+
+`cp ~/.ssh/id_rsa.pub ~/.ssh/authorized_keys`
+
 - Alternatively, you can add in the keys using SSH (if authorized keys exists):
-cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+
+`cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys`
+
 - Make sure that remote login is allowed on your machine:
-ssh username@ip-address
+
+`ssh username@ip-address`
+
 - Now you can go ahead and log into your user profile and you will not be prompted for a password. However, if you set a passphrase when creating your SSH key, you will be asked to enter the passphrase at that time (and whenever else you log in in the future).
 7. For running nodes you need to create a config.json file.
 
 Example:
+```
 {
  "xctestrunPath": "path to .xctestrun, this file generate by Xcode when make a build for test",
     "outputDirectoryPath": "path where tests results will be collected",
-    "rerunFailedTest": 1, // attempts for retry
+    "rerunFailedTest": 1, //attempts for retry
     "testsBucket": 1,
-    "testsExecutionTimeout": 120, // timeout
-    "nodes": // array of nodes (mac)
+    "testsExecutionTimeout": 120, //timeout
+    "nodes": //array of nodes (mac)
     [
         {
           "name": "Node1",
@@ -97,24 +111,32 @@ Example:
         }
     ]
 }
-- xctestrunPath - to get this file you have to build the project for tests.
-And then go to DerivedData folder and find the path to the file .xctestrun
-- outputDirectoryPath - in your SIFT folder create Results folder and give the path to this key
-- host - 127.0.0.1, - Localhost has always the IP address 127.0.0.1. For remote nodes use the ip address of the remote machine
-- port - 22 - for SSH connection
-- username - name of your machine - use the terminal command “echo $USER” and you will see the name of your machine
-- password - password of your machine
-- deploymentPath - you can create WorkspaceSift folder right in your SIFT folder. Sift creates copies of test runners on every node and keeps and uses them from this folder
+```
+
+Description of fields in the table
+|Field|Description|
+|:----|:-----|
+|xctestrunPath|to get this file you have to build the project for tests and then go to DerivedData folder and find the path to the file .xctestrun|
+|outputDirectoryPath|in your SIFT folder create Results folder and give the path to this key|
+|host|127.0.0.1, - Localhost has always the IP address 127.0.0.1. For remote nodes use the ip address of the remote machine|
+|port|22 - for SSH connection|
+|username|name of your machine - use the terminal command “echo $USER” and you will see the name of your machine|
+|password|password of your machine|
+|deploymentPath|you can create WorkspaceSift folder right in your SIFT folder. Sift creates copies of test runners on every node and keeps and uses them from this folder|
 
 How to create Xcode scheme for running Sift from SDK
 
 1. In Xcode create a new scheme for running Sift. 
 2. Choose “Run” in the left panel. 
 3. Add Arguments Passed On Launch:
+
 “run” command for running tests
+
 “--config” + the path to config.json file on your sift node
+
 “--verbose”
-Using this scheme you can run SIft from Xcode.
+
+Using this scheme you can run Sift from Xcode.
 
 ## #3.4. Setup test nodes
 
@@ -151,8 +173,8 @@ Please check that all Pre-requirements (#3) are done
 ## #4.2. Run of tests
 
 Run of tests, how to run (all setup actions were done before) 
-When you are ready with your own json file, go to the SIFT repo-> use shortcut “command+shift+>”  (or in terminal type in “defaults write com.apple.Finder AppleShowAllFiles true” and press “Enter.” 
-Then type in “killall Finder” and press “Enter” again) and you will see hidden files, you need to open the “.build->release” folder and paste here your JSON file.
+When you are ready with your own json file, go to the SIFT repo-> use shortcut “command+shift+>”  (or in terminal type in `defaults write com.apple.Finder AppleShowAllFiles true` and press “Enter” 
+Then type in `killall Finder` and press “Enter” again) and you will see hidden files, you need to open the “.build->release” folder and paste here your JSON file.
 
 How to start test run from SDK IDE 
 
@@ -160,8 +182,10 @@ In Xcode choose the scheme you’ve created for running Sift and run the project
 
 How to start test run from command line
 In terminal go to the path of your “config.json” file folder and write commands:
-“./sift run --config config.json” // run tests
-“./sift list --config config.json” // print all tests from the bundle (check before run)
+
+`./sift run --config config.json` // run tests
+
+`./sift list --config config.json` // print all tests from the bundle (check before run)
 
 ## #4.3. Test results
 
