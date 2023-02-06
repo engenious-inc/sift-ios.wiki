@@ -38,13 +38,23 @@ YouTube TODO add link
 
 ### #3.1.3. General CI/CD setup
 
--general section setup:
+-general section setup
 
--parameterized build is optional parameter in current pipeline it used for change git branch
-![](file:///Users/yuliya/Desktop/Screenshot%202023-02-06%20at%2014.49.23.png)
+-parameterized build is optional parameter, in current pipeline it is used for changing git branch
+
+<img width="525" alt="Screenshot 2023-02-06 at 14 49 23" src="https://user-images.githubusercontent.com/108512552/216979504-210044f5-5ca4-4fde-befa-71d243c5f5be.png">
+
+
+
 
 
 ### #3.1.4. Triggers
+
+Build triggers setup:
+<img width="584" alt="Screenshot 2023-02-06 at 16 11 56" src="https://user-images.githubusercontent.com/108512552/216980182-d05d7c26-93c9-416b-b97d-979271f4fcd8.png">
+
+
+SCM is scheduler with parameters used for scan git repository changes.
 
 
 ### #3.1.5. Common scheme of pipeline
