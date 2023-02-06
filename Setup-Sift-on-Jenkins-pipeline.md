@@ -19,10 +19,29 @@ YouTube TODO add link
 ### #3.1.1. Data storage
 
 
+1. All github repositories with
+* Application(s)
+* Sift
+2. Create separate github user for Jenkins if needed for each repository
+* Github guide https://docs.github.com/en/get-started/signing-up-for-github/signing-up-for-a-new-github-account
+* Git repository and Jenkins job guide https://www.thegeekstuff.com/2016/10/jenkins-git-setup/ 
+
+
 ### #3.1.2. Links for documentation
 
+1. create AWS ec2 instance with Jenkins:[ https://devopsarticle.com/how-to-install-jenkins-on-aws-ec2-ubuntu-20-04/](https://devopsarticle.com/how-to-install-jenkins-on-aws-ec2-ubuntu-20-04/)
+2. install «git» plugin for manipulations with git in pipeline: https://plugins.jenkins.io/git/ 
+3. Install credentials binding plugin: https://plugins.jenkins.io/credentials-binding/
+4. create setup macos jenkins node: https://www.macstadium.com/blog/setting-up-a-macstadium-hosted-mac-mini-as-a-jenkins-build-agent 
+5. create empty Jenkins pipeline guide:[ https://www.jenkins.io/doc/book/pipeline/getting-started/](https://www.jenkins.io/doc/book/pipeline/getting-started/)
+6. go to pipeline settings
 
 ### #3.1.3. General CI/CD setup
+
+-general section setup:
+
+-parameterized build is optional parameter in current pipeline it used for change git branch
+![](file:///Users/yuliya/Desktop/Screenshot%202023-02-06%20at%2014.49.23.png)
 
 
 ### #3.1.4. Triggers
