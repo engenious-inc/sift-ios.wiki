@@ -1,36 +1,33 @@
 
 # #1. Environment
 
-1. Local PC of SDET
-1. iOS, XCode
-1. iOS/macOS simulators and devices
+Mac
 
-
-# #2. Links
+# #2. Youtube Config Instructions
 
 YouTube TODO add link
 
-# #3. Pre-requirements
+# #3. requisites 
 
 
 ## #3.1. Setup SDK
 
 ### Install SDK
 1. Install Xcode from the App Store on your Mac.
-2. Use Xcode 13 < Up to next major version (App Store -> Xcode)
+2. We support Xcode 13 and Up (App Store -> Xcode)
 https://developer.apple.com/documentation/xcode 
 
-### Special case:
+### External requirements:
 
 For running Sift you have to install Homebrew.
 First check if you have it on your Mac. Open terminal and write the command:
 
 `brew -v`
 
-If the terminal shows you the Homebrew version you can continue with the next step. If not, just follow the instructions from official Homebrew documentation.
+If the terminal shows you the Homebrew version you can continue with the next step. If not, just follow the instructions from the official Homebrew documentation.
 https://docs.brew.sh/Installation
 
-## #3.2. Setup applications builds
+## #3.2. Pre
 
 ### Application which is tested and autotests 
 
@@ -38,9 +35,9 @@ https://docs.brew.sh/Installation
 
 2. Go to DerivedData folder and find the path to the file .xctestrun. This path will be used in the config.json file in next steps as a value for key "xctestrunPath".
 
-### Build from terminal
+### Build binary for XCUITest
 
-You can use the terminal to build for testing. In this case you can specify a path to DerivedData. It will be easier to find the xctestrun file. And then you can get the path to the xctestrun file from this directory and in next steps as a value for key "xctestrunPath".
+You can use the terminal to build for testing. In this case, you can specify a path to DerivedData. It will be easier to find the xctestrun file. And then you can get the path to the xctestrun file from this directory and in the next steps as a value for key "xctestrunPath".
 
 Example:
 
@@ -176,7 +173,7 @@ There are some recommendations to check before running on a device:
 
 ## #4.1. Environment readiness
 
-Please check that all Pre-requirements (#3) are done
+Please check that all Pre-requirements (#3) are met
 
 
 ## #4.2. Run of tests
