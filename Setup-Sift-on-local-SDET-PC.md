@@ -1,13 +1,15 @@
 
 # #1. Environment
 
-Mac
+1. Local PC of SDET (Mac)
+1. XCode
+1. iOS/macOS simulators and devices
 
 # #2. Youtube Config Instructions
 
-YouTube TODO add link
+https://www.youtube.com/playlist?list=PL0NKQzzeSJhbNOKjvs_8acstqI_qGGSV4 
 
-# #3. requisites 
+# #3. Pre-requirements
 
 
 ## #3.1. Setup SDK
@@ -27,7 +29,7 @@ First check if you have it on your Mac. Open terminal and write the command:
 If the terminal shows you the Homebrew version you can continue with the next step. If not, just follow the instructions from the official Homebrew documentation.
 https://docs.brew.sh/Installation
 
-## #3.2. Pre
+## #3.2. Setup applications builds
 
 ### Application which is tested and autotests 
 
@@ -35,7 +37,7 @@ https://docs.brew.sh/Installation
 
 2. Go to DerivedData folder and find the path to the file .xctestrun. This path will be used in the config.json file in next steps as a value for key "xctestrunPath".
 
-### Build binary for XCUITest
+### Build binary for XCUITest from terminal
 
 You can use the terminal to build for testing. In this case, you can specify a path to DerivedData. It will be easier to find the xctestrun file. And then you can get the path to the xctestrun file from this directory and in the next steps as a value for key "xctestrunPath".
 
