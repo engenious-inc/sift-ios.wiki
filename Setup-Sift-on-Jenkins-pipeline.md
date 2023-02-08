@@ -7,9 +7,9 @@
 1. iOS/macOS simulators and devices
 
 
-# #2. Links
+# #2. Youtube Config Instructions
 
-YouTube TODO add link
+https://www.youtube.com/playlist?list=PL0NKQzzeSJhaIao-fNRDA7WvKlvvDL_Ck
 
 
 # #3. Pre-requirements
