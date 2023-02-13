@@ -18,6 +18,7 @@ https://www.youtube.com/playlist?list=PL0NKQzzeSJhbNOKjvs_8acstqI_qGGSV4
 1. Install Xcode from the App Store on your Mac.
 2. We support Xcode 13 and Up (App Store -> Xcode)
 https://developer.apple.com/documentation/xcode 
+3. Install Command Line Tools for Xcode.
 
 ### External requirements:
 
