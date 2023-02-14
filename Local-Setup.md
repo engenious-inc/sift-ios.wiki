@@ -1,15 +1,14 @@
 
 # #1. Environment
 
-1. Local PC of SDET (Mac)
-1. XCode
-1. iOS/macOS simulators and devices
+1. Mac 
+2. XCode
 
 # #2. Youtube Config Instructions
 
 https://www.youtube.com/playlist?list=PL0NKQzzeSJhbNOKjvs_8acstqI_qGGSV4 
 
-# #3. Pre-requirements
+# #3. Prerequisites
 
 
 ## #3.1. Setup SDK
