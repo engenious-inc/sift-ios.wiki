@@ -8,7 +8,7 @@
 
 https://www.youtube.com/playlist?list=PL0NKQzzeSJhbNOKjvs_8acstqI_qGGSV4 
 
-# #3. Prerequisites
+# #3. Pre-requirements
 
 
 ## #3.1. Setup SDK
