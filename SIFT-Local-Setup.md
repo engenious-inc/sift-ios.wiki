@@ -24,7 +24,7 @@ https://developer.apple.com/documentation/xcode
 For running Sift you have to install Homebrew.
 First check if you have it on your Mac. Open terminal and write the command:
 
-`brew -v`
+```brew -v```
 
 If the terminal shows you the Homebrew version you can continue with the next step. If not, just follow the instructions from the official Homebrew documentation.
 https://docs.brew.sh/Installation
