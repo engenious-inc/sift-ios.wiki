@@ -24,7 +24,9 @@ https://developer.apple.com/documentation/xcode
 For running Sift you have to install Homebrew.
 First check if you have it on your Mac. Open terminal and write the command:
 
-```brew -v```
+```
+brew -v
+```
 
 If the terminal shows you the Homebrew version you can continue with the next step. If not, just follow the instructions from the official Homebrew documentation.
 https://docs.brew.sh/Installation
@@ -43,7 +45,9 @@ You can use the terminal to build for testing. In this case, you can specify a p
 
 Example:
 
-`xcodebuild -workspace MyApp.xcworkspace -scheme MyAppScheme -sdk iphonesimulator -destination 'platform=iOS Simulator,name=iPhone 12,OS=16.2' -derivedDataPath pathToFolderForXctestrunFIle build-for-testing`
+```
+xcodebuild -workspace MyApp.xcworkspace -scheme MyAppScheme -sdk iphonesimulator -destination 'platform=iOS Simulator,name=iPhone 12,OS=16.2' -derivedDataPath pathToFolderForXctestrunFIle build-for-testing
+```
 
 ## #3.3. Setup sift node(s)
 
