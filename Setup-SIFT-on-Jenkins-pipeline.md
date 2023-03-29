@@ -1,18 +1,12 @@
 
-# #1. Environment
+# Environment
 
 1. Jenkins environment
 1. AWS EC2 nodes
 1. iOS, XCode
 1. iOS/macOS simulators and devices
 
-
-# #2. Youtube Config Instructions
-
-https://www.youtube.com/playlist?list=PL0NKQzzeSJhaIao-fNRDA7WvKlvvDL_Ck
-
-
-# #3. Pre-requirements
+# Pre-requirements
 
 ## #3.1. CI/CD pipeline setup
 
