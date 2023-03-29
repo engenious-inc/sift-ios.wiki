@@ -266,5 +266,6 @@ Final results.json view
 Final results.txt view
 Final results.xml view
 
-
+## Special case
+If you want to keep all run results you have to move them in a separate folder, because Sift refreshes the Results folder before every new test run.
 
