@@ -8,9 +8,9 @@
 
 # Pre-requirements
 
-## #3.1. CI/CD pipeline setup
+## CI/CD pipeline setup
 
-### #3.1.1. Data storage
+### Data storage
 
 
 1. All github repositories with
@@ -21,7 +21,7 @@
 * Git repository and Jenkins job guide https://www.thegeekstuff.com/2016/10/jenkins-git-setup/ 
 
 
-### #3.1.2. Links for documentation
+### Links for documentation
 
 1. create AWS ec2 instance with Jenkins:[ https://devopsarticle.com/how-to-install-jenkins-on-aws-ec2-ubuntu-20-04/](https://devopsarticle.com/how-to-install-jenkins-on-aws-ec2-ubuntu-20-04/)
 2. install «git» plugin for manipulations with git in pipeline: https://plugins.jenkins.io/git/ 
@@ -30,7 +30,7 @@
 5. create empty Jenkins pipeline guide:[ https://www.jenkins.io/doc/book/pipeline/getting-started/](https://www.jenkins.io/doc/book/pipeline/getting-started/)
 6. go to pipeline settings
 
-### #3.1.3. General CI/CD setup
+### General CI/CD setup
 
 -general section setup
 
@@ -38,11 +38,7 @@
 
 <img width="525" alt="Screenshot 2023-02-06 at 14 49 23" src="https://user-images.githubusercontent.com/108512552/216979504-210044f5-5ca4-4fde-befa-71d243c5f5be.png">
 
-
-
-
-
-### #3.1.4. Triggers
+### Triggers
 
 Build triggers setup:
 
@@ -51,7 +47,7 @@ Build triggers setup:
 SCM is scheduler with parameters which is used for scan git repository changes.
 
 
-### #3.1.5. Common scheme of pipeline
+### Common scheme of pipeline
 
 Pipeline build has to be made in macos agent: 
 https://www.macstadium.com/blog/setting-up-a-macstadium-hosted-mac-mini-as-a-jenkins-build-agent
@@ -69,7 +65,7 @@ Pipeline has 5 stages:
 
 
 
-## #3.2. Applications builds in pipeline
+## Applications builds in pipeline
 
 ### Checkout
 Get app repository and sift repository source code:
@@ -130,7 +126,7 @@ Credentials guide: https://www.jenkins.io/doc/book/using/using-credentials/
 
 
 
-## #3.3. Sift nodes in pipeline
+## Sift nodes in pipeline
 
 Build sift in separate folder:
 
@@ -151,7 +147,7 @@ Build sift in separate folder:
 
 
 
-## #3.4. Test nodes and runs in pipeline
+## Test nodes and runs in pipeline
 
 ### Setup pipeline
 
@@ -191,7 +187,7 @@ Get simulator UDID in Xcode to boot it if device visualization is needed. You ca
 
 
 
-## #3.5. Deployment in pipeline
+## Deployment in pipeline
 
 Ipa file will be saved in a separate file with sift test reports if run was successful. 
 
@@ -205,7 +201,7 @@ success {
 ```
 
 
-## #3.6. Report artifacts in pipeline
+## Report artifacts in pipeline
 
 Save tests run report in Jenkins as artifact.
 
@@ -231,15 +227,15 @@ Jenkins artifact guide: https://www.jenkins.io/doc/pipeline/tour/tests-and-artif
 }
 ```
 
-# #4. Workflow
+# Workflow
 
 
-## #4.1. Environment readiness
+## Environment readiness
 
 Please check that all Pre-requirements (#3) are done
 
 
-## #4.2. Run of tests
+## Run of tests
 
 ### Run options: 
 * Build will be triggered by schedule after new changes in repository
@@ -254,7 +250,7 @@ Please check that all Pre-requirements (#3) are done
 
 
 
-## #4.3. Test results
+## Test results
 
 
 To get test results you need to click on finished or failed build and go to build Artifacts link:
