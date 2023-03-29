@@ -71,7 +71,7 @@ You are now ready to enable remote login by following this path:
 
 **System Preferences -> Sharing -> Remote Login**
 
-## Set up SSH key
+Set up SSH key
 
 Go to the path `SIFT\.build\release` and create here **"config.json"** file.
 Click the **config.json** file hold option button and Copy **“config.json”** as **Pathname**.
