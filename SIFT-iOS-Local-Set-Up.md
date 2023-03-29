@@ -148,19 +148,16 @@ Paste the name of your mac and the password to mac as a value for "username" and
 
 ### Description of the fields in the config file table
 
-**xctestrunPath** - to get this file you have to build the project for tests and then go to DerivedData folder and find the path to the file .xctestrun
-
-**outputDirectoryPath** - in your SIFT folder create Results folder and give the path to this key
-
-**host** - 127.0.0.1, - Localhost has always the IP address 127.0.0.1. For remote nodes use the ip address of the remote machine
-
-**port** - 22 - for SSH connection
-
-**username **- name of your machine - use the terminal command “echo $USER” and you will see the name of your machine
-
-**password** - password of your machine
-
-**deploymentPath** - you can create WorkspaceSift folder right in your SIFT folder. Sift creates copies of test runners on every node and keeps and uses them from this folder
+### Description of fields in the table
+|Field|Description|
+|:----|:-----|
+|xctestrunPath|to get this file you have to build the project for tests and then go to DerivedData folder and find the path to the file .xctestrun|
+|outputDirectoryPath|in your SIFT folder create Results folder and give the path to this key|
+|host|127.0.0.1, - Localhost has always the IP address 127.0.0.1. For remote nodes use the ip address of the remote machine|
+|port|22 - for SSH connection|
+|username|name of your machine - use the terminal command “echo $USER” and you will see the name of your machine|
+|password|password of your machine|
+|deploymentPath|you can create WorkspaceSift folder right in your SIFT folder. Sift creates copies of test runners on every node and keeps and uses them from this folder|
 
 ### How to set up SSH key
 
